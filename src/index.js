@@ -36,7 +36,7 @@ root.render(
             target="_blank"
             rel="noopener noreferrer"
           >
-            Quick Peek of Dashboard
+            Quick Peek
           </a>
         }
       />
