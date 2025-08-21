@@ -58,6 +58,16 @@ function Navbar() {
                   Support
                 </Link>
               </li>
+              <li className="nav-item">
+                <a
+                  className="nav-link active"
+                  href="https://zerodhadashboard-ewqj.onrender.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Quick Peek of Dashboard
+                </a>
+              </li>
             </ul>
           </form>
         </div>
