@@ -65,7 +65,7 @@ function Navbar() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Quick Peek of Dashboard
+                  Quick Peek
                 </a>
               </li>
             </ul>
